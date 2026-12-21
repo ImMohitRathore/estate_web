@@ -154,9 +154,6 @@ export default function Properties({ v }: { v: ViewModel }) {
                 </Fragment>
               ))}
             </div>
-            <span style={{ fontSize: "12px", color: "rgba(255,255,255,0.6)", letterSpacing: "0.03em" }}>
-              Rates vary by size <span style={{ color: "#C9BEB5" }}>· Small · Medium · Large · Lavish</span>
-            </span>
           </div>
         </div>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "28px 44px", alignItems: "flex-start" }}>
