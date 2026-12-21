@@ -355,8 +355,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       [
         "Warehouse & Logistics Solutions",
         "Industrial",
-        "/media/warehouse-final.jpg",
-        "Modern warehouse with loading docks and trucks",
+        "/media/exp-warehouse-logistics.jpg",
+        "Logistics hub with warehouses, container yard and expressway",
         "Warehouses and logistics space near highways and industrial hubs, sized to your operations.",
         ["Built-to-suit and ready warehouses", "Highway and port connectivity", "Lease or outright purchase"],
       ],
