@@ -111,7 +111,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
           types: "Retail shop · Showroom · Office · Restaurant",
           p: "₹ 50",
           u: "/Sq.Ft. onwards",
-          img: "/media/commercial.jpg",
+          img: "/media/vp-commercial.jpg",
           alt: "Glass commercial building with premium showrooms on the ground floor",
         },
         {
@@ -167,7 +167,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
           R("Boutique / Office", "₹50 L"),
           R("Restaurant", "₹1 Cr"),
         ],
-        img: "/media/commercial.jpg",
+        img: "/media/vp-commercial.jpg",
         alt: "Glass commercial building with premium showrooms on the ground floor",
       },
       {
@@ -638,8 +638,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       "/media/residential-tower.jpg",
       "/media/villa-duplex.jpg",
       "/media/villa-duplex.jpg",
-      "/media/commercial.jpg",
-      "/media/commercial.jpg",
+      "/media/vp-commercial.jpg",
+      "/media/vp-commercial.jpg",
       "/media/vp-industrial.jpg",
     ];
     return {
