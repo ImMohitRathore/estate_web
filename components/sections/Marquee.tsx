@@ -18,10 +18,10 @@ export default function Marquee({ v }: { v: ViewModel }) {
           fontFamily: "'Outfit', 'Montserrat', sans-serif",
           fontSize: "58px",
           fontWeight: "500",
-          letterSpacing: "0.05em",
+          letterSpacing: "0.07em",
           lineHeight: "1.15",
           color: "#FFFFFF",
-          textShadow: "2.20px 0.00px 0 #1C1C1E, 2.13px 0.57px 0 #1C1C1E, 1.91px 1.10px 0 #1C1C1E, 1.56px 1.56px 0 #1C1C1E, 1.10px 1.91px 0 #1C1C1E, 0.57px 2.13px 0 #1C1C1E, 0.00px 2.20px 0 #1C1C1E, -0.57px 2.13px 0 #1C1C1E, -1.10px 1.91px 0 #1C1C1E, -1.56px 1.56px 0 #1C1C1E, -1.91px 1.10px 0 #1C1C1E, -2.13px 0.57px 0 #1C1C1E, -2.20px 0.00px 0 #1C1C1E, -2.13px -0.57px 0 #1C1C1E, -1.91px -1.10px 0 #1C1C1E, -1.56px -1.56px 0 #1C1C1E, -1.10px -1.91px 0 #1C1C1E, -0.57px -2.13px 0 #1C1C1E, -0.00px -2.20px 0 #1C1C1E, 0.57px -2.13px 0 #1C1C1E, 1.10px -1.91px 0 #1C1C1E, 1.56px -1.56px 0 #1C1C1E, 1.91px -1.10px 0 #1C1C1E, 2.13px -0.57px 0 #1C1C1E",
+          textShadow: "3.40px 0.00px 0 #1C1C1E, 3.33px 0.66px 0 #1C1C1E, 3.14px 1.30px 0 #1C1C1E, 2.83px 1.89px 0 #1C1C1E, 2.40px 2.40px 0 #1C1C1E, 1.89px 2.83px 0 #1C1C1E, 1.30px 3.14px 0 #1C1C1E, 0.66px 3.33px 0 #1C1C1E, 0.00px 3.40px 0 #1C1C1E, -0.66px 3.33px 0 #1C1C1E, -1.30px 3.14px 0 #1C1C1E, -1.89px 2.83px 0 #1C1C1E, -2.40px 2.40px 0 #1C1C1E, -2.83px 1.89px 0 #1C1C1E, -3.14px 1.30px 0 #1C1C1E, -3.33px 0.66px 0 #1C1C1E, -3.40px 0.00px 0 #1C1C1E, -3.33px -0.66px 0 #1C1C1E, -3.14px -1.30px 0 #1C1C1E, -2.83px -1.89px 0 #1C1C1E, -2.40px -2.40px 0 #1C1C1E, -1.89px -2.83px 0 #1C1C1E, -1.30px -3.14px 0 #1C1C1E, -0.66px -3.33px 0 #1C1C1E, -0.00px -3.40px 0 #1C1C1E, 0.66px -3.33px 0 #1C1C1E, 1.30px -3.14px 0 #1C1C1E, 1.89px -2.83px 0 #1C1C1E, 2.40px -2.40px 0 #1C1C1E, 2.83px -1.89px 0 #1C1C1E, 3.14px -1.30px 0 #1C1C1E, 3.33px -0.66px 0 #1C1C1E",
           whiteSpace: "nowrap",
         }}
       >

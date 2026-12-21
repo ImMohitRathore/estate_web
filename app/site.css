@@ -476,7 +476,7 @@ textarea.es-line {
   }
   .m-marq > div {
     font-size: 30px !important;
-    text-shadow: 1.40px 0.00px 0 #1C1C1E, 1.35px 0.36px 0 #1C1C1E, 1.21px 0.70px 0 #1C1C1E, 0.99px 0.99px 0 #1C1C1E, 0.70px 1.21px 0 #1C1C1E, 0.36px 1.35px 0 #1C1C1E, 0.00px 1.40px 0 #1C1C1E, -0.36px 1.35px 0 #1C1C1E, -0.70px 1.21px 0 #1C1C1E, -0.99px 0.99px 0 #1C1C1E, -1.21px 0.70px 0 #1C1C1E, -1.35px 0.36px 0 #1C1C1E, -1.40px 0.00px 0 #1C1C1E, -1.35px -0.36px 0 #1C1C1E, -1.21px -0.70px 0 #1C1C1E, -0.99px -0.99px 0 #1C1C1E, -0.70px -1.21px 0 #1C1C1E, -0.36px -1.35px 0 #1C1C1E, -0.00px -1.40px 0 #1C1C1E, 0.36px -1.35px 0 #1C1C1E, 0.70px -1.21px 0 #1C1C1E, 0.99px -0.99px 0 #1C1C1E, 1.21px -0.70px 0 #1C1C1E, 1.35px -0.36px 0 #1C1C1E !important;
+    text-shadow: 2.00px 0.00px 0 #1C1C1E, 1.96px 0.39px 0 #1C1C1E, 1.85px 0.77px 0 #1C1C1E, 1.66px 1.11px 0 #1C1C1E, 1.41px 1.41px 0 #1C1C1E, 1.11px 1.66px 0 #1C1C1E, 0.77px 1.85px 0 #1C1C1E, 0.39px 1.96px 0 #1C1C1E, 0.00px 2.00px 0 #1C1C1E, -0.39px 1.96px 0 #1C1C1E, -0.77px 1.85px 0 #1C1C1E, -1.11px 1.66px 0 #1C1C1E, -1.41px 1.41px 0 #1C1C1E, -1.66px 1.11px 0 #1C1C1E, -1.85px 0.77px 0 #1C1C1E, -1.96px 0.39px 0 #1C1C1E, -2.00px 0.00px 0 #1C1C1E, -1.96px -0.39px 0 #1C1C1E, -1.85px -0.77px 0 #1C1C1E, -1.66px -1.11px 0 #1C1C1E, -1.41px -1.41px 0 #1C1C1E, -1.11px -1.66px 0 #1C1C1E, -0.77px -1.85px 0 #1C1C1E, -0.39px -1.96px 0 #1C1C1E, -0.00px -2.00px 0 #1C1C1E, 0.39px -1.96px 0 #1C1C1E, 0.77px -1.85px 0 #1C1C1E, 1.11px -1.66px 0 #1C1C1E, 1.41px -1.41px 0 #1C1C1E, 1.66px -1.11px 0 #1C1C1E, 1.85px -0.77px 0 #1C1C1E, 1.96px -0.39px 0 #1C1C1E !important;
     gap: 16px !important;
   }
   .esp-arrow {
