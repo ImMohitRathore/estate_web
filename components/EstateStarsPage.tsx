@@ -85,7 +85,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
           types: "Open plots & land",
           p: "₹ 5",
           u: "/Sq.Ft. onwards",
-          img: "/media/plot.jpg",
+          img: "/media/vp-plots.jpg",
           alt: "Empty premium plot between luxury villas with hills behind",
         },
         {
@@ -129,7 +129,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
         types: "Open plots & land",
         p: "₹15 Lakh",
         u: "/ gunta onwards",
-        img: "/media/plot.jpg",
+        img: "/media/vp-plots.jpg",
         alt: "Empty premium plot between luxury villas with hills behind",
       },
       {
@@ -634,7 +634,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
     const cur = list[act];
     const pad = (n) => (n < 10 ? "0" : "") + n;
     const imgs = [
-      "/media/plot.jpg",
+      "/media/vp-plots.jpg",
       "/media/residential-tower.jpg",
       "/media/villa-duplex.jpg",
       "/media/villa-duplex.jpg",
