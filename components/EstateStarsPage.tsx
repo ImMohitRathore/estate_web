@@ -85,7 +85,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
           types: "Open plots & land",
           p: "₹ 5",
           u: "/Sq.Ft. onwards",
-          img: "/media/vp-plots.jpg",
+          img: "/media/vp-plot-land.jpg",
           alt: "Empty premium plot between luxury villas with hills behind",
         },
         {
@@ -129,7 +129,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
         types: "Open plots & land",
         p: "₹15 Lakh",
         u: "/ gunta onwards",
-        img: "/media/vp-plots.jpg",
+        img: "/media/vp-plot-land.jpg",
         alt: "Empty premium plot between luxury villas with hills behind",
       },
       {
@@ -282,7 +282,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
   }
   _lf() {
     const L = [
-      ["Plot", "/media/square-ref-plot.jpg", "Empty premium plot between luxury villas with hills behind"],
+      ["Plot", "/media/lf-plot-township.jpg", "Premium plotted township with landscaped roads, towers and hills behind"],
       ["Apartment", "/media/apartment.jpg", "Tall premium residential tower overlooking green city"],
       ["Retail shop", "/media/retail-wide.jpg", "Elegant boutique storefront with arched window"],
       [
@@ -634,7 +634,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
     const cur = list[act];
     const pad = (n) => (n < 10 ? "0" : "") + n;
     const imgs = [
-      "/media/vp-plots.jpg",
+      "/media/vp-plot-land.jpg",
       "/media/residential-tower.jpg",
       "/media/villa-duplex.jpg",
       "/media/villa-duplex.jpg",
