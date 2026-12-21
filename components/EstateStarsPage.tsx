@@ -640,8 +640,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       pillTf: deal === "rent" ? "translateX(0)" : "translateX(100%)",
       propEyebrow: deal === "rent" ? "Verified properties" : "Properties",
       deals: [
-        ["rent", "Looking to Rent | Lease"],
-        ["buy", "Looking to Buy | Invest"],
+        ["rent", "Rent | Lease"],
+        ["buy", "Buy | Invest"],
       ].map((d) => ({
         label: d[1],
         sel: deal === d[0] ? "true" : "false",
@@ -674,7 +674,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       progT: st.prog ? "width 6.4s linear" : "none",
       cats: list.map((c, k) => ({
         num: pad(k + 1),
-        lbl: deal === "rent" ? "ONWARDS · PER MONTH" : "ONWARDS",
+        lbl: deal === "rent" ? "Per Month" : "Onwards",
         name: c.name,
         types: c.types,
         p: c.p + (/^\/Sq\.Ft\./.test(c.u || "") ? "/Sq.Ft." : ""),

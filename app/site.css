@@ -616,11 +616,15 @@ textarea.es-line {
 
 /* Mobile: keep the Rent/Buy toggle inside the screen */
 @media (max-width: 640px) {
-  [aria-label="What are you looking for"] {
+  .esp-dealrow {
     width: 100% !important;
   }
+  [aria-label="What are you looking for"] {
+    width: auto !important;
+    flex: 1 1 auto !important;
+  }
   .esp-tab {
-    font-size: 11.5px !important;
-    padding: 10px 4px !important;
+    font-size: 13px !important;
+    padding: 10px 6px !important;
   }
 }

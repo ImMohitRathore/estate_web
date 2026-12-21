@@ -93,8 +93,10 @@ export default function Properties({ v }: { v: ViewModel }) {
             </h2>
           </div>
           <div
-            style={{ flex: "0 0 auto", display: "flex", flexDirection: "column", alignItems: "flex-end", gap: "8px" }}
+            className="esp-dealrow"
+            style={{ flex: "0 0 auto", display: "flex", alignItems: "center", gap: "14px" }}
           >
+            <span style={{ fontSize: "14px", color: "rgba(255,255,255,0.7)", whiteSpace: "nowrap" }}>Looking to</span>
             <div
               role="tablist"
               aria-label="What are you looking for"
@@ -102,7 +104,7 @@ export default function Properties({ v }: { v: ViewModel }) {
               style={{
                 position: "relative",
                 display: "flex",
-                width: "430px",
+                width: "300px",
                 maxWidth: "100%",
                 boxSizing: "border-box",
                 padding: "5px",
@@ -320,7 +322,7 @@ export default function Properties({ v }: { v: ViewModel }) {
                         gap: "1px",
                       }}
                     >
-                      <span style={{ fontSize: "10px", letterSpacing: "0.14em", color: "rgba(255,255,255,0.55)" }}>
+                      <span style={{ fontSize: "10px", letterSpacing: "0.04em", color: "rgba(255,255,255,0.55)" }}>
                         {c.lbl}
                       </span>
                       <span style={{ fontSize: "15px", fontWeight: "500", color: "#FFFFFF", whiteSpace: "nowrap" }}>
