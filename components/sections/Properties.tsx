@@ -431,7 +431,7 @@ export default function Properties({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.5)",
               }}
             >
-              Rates differ depending on location, project type, construction stage, size, furniture status and demand.
+              Note: Indicative rates may vary based on location, project type, property size, construction stage &amp; furnishing status.
             </p>
           </div>
         </div>
