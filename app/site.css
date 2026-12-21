@@ -476,6 +476,7 @@ textarea.es-line {
   }
   .m-marq > div {
     font-size: 30px !important;
+    -webkit-text-stroke-width: 1.7px !important;
     gap: 16px !important;
   }
   .esp-arrow {
