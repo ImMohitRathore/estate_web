@@ -653,7 +653,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
           }
         },
       })),
-      dealTag: deal === "rent" ? "For rent · lease" : "To buy · invest",
+      dealTag: deal === "rent" ? "Rent · Lease" : "Buy · Invest",
       count: pad(list.length),
       cur: {
         num: pad(act + 1),
