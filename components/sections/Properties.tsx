@@ -321,7 +321,7 @@ export default function Properties({ v }: { v: ViewModel }) {
                       }}
                     >
                       <span style={{ fontSize: "10px", letterSpacing: "0.14em", color: "rgba(255,255,255,0.55)" }}>
-                        ONWARDS
+                        {c.lbl}
                       </span>
                       <span style={{ fontSize: "15px", fontWeight: "500", color: "#FFFFFF", whiteSpace: "nowrap" }}>
                         {c.p}
