@@ -403,8 +403,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       [
         "Market Analysis & Feasibility",
         "For projects",
-        "/media/comprehensive-reference.jpg",
-        "Team of consultants reviewing market charts in a boardroom",
+        "/media/exp-market-analysis.jpg",
+        "Estate Stars analysts reviewing price trends, a master plan and a tower model",
         "Data-backed studies so developers and landowners know what will sell, and at what price.",
         ["Local demand and price trends", "Project feasibility reports", "Clear advice on what suits your land best"],
       ],
