@@ -119,7 +119,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
           types: "Warehouse",
           p: "₹ 10–15",
           u: "/Sq.Ft. onwards",
-          img: "/media/warehouse.jpg",
+          img: "/media/vp-industrial.jpg",
           alt: "Modern logistics warehouse with loading docks and trucks",
         },
       ];
@@ -175,7 +175,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
         types: "Warehouse",
         p: "₹50 Lakh",
         u: "onwards",
-        img: "/media/warehouse.jpg",
+        img: "/media/vp-industrial.jpg",
         alt: "Modern logistics warehouse with loading docks and trucks",
       },
     ];
@@ -640,7 +640,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       "/media/villa-duplex.jpg",
       "/media/commercial.jpg",
       "/media/commercial.jpg",
-      "/media/warehouse.jpg",
+      "/media/vp-industrial.jpg",
     ];
     return {
       pillTf: deal === "rent" ? "translateX(0)" : "translateX(100%)",
