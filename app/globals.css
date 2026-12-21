@@ -1,0 +1,12 @@
+/* Base rules. The full ESTATE STARS design system lives in ./site.css. */
+html {
+  scroll-behavior: smooth;
+}
+html,
+body {
+  overflow-x: clip;
+}
+img,
+video {
+  max-width: 100%;
+}
