@@ -287,8 +287,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       ["Retail shop", "/media/retail-wide.jpg", "Elegant boutique storefront with arched window"],
       [
         "Showroom",
-        "/media/square-ref-commercial.jpg",
-        "Glass commercial building with premium showrooms on the ground floor",
+        "/media/showroom-tower.jpg",
+        "Luxury glass tower with a double-height retail showroom at the base",
       ],
       ["Office", "/media/office.jpg", "Premium office with long desks and glass cabins"],
       ["Warehouse", "/media/square-ref-industrial.jpg", "Modern logistics warehouse with loading docks and trucks"],
