@@ -613,3 +613,14 @@ textarea.es-line {
 .rb-wrap .rb-col:hover {
   flex-grow: 1.5;
 }
+
+/* Mobile: keep the Rent/Buy toggle inside the screen */
+@media (max-width: 640px) {
+  [aria-label="What are you looking for"] {
+    width: 100% !important;
+  }
+  .esp-tab {
+    font-size: 11.5px !important;
+    padding: 10px 4px !important;
+  }
+}
