@@ -294,7 +294,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
         "Luxury glass tower with a double-height retail showroom at the base",
       ],
       ["Office", "/media/office.jpg", "Premium office with long desks and glass cabins"],
-      ["Warehouse", "/media/square-ref-industrial.jpg", "Modern logistics warehouse with loading docks and trucks"],
+      ["Warehouse", "/media/lf-warehouse-solar.jpg", "Large logistics park with solar-roof warehouses and trucks at the docks"],
     ];
     this._lfn = L.length;
     const i = ((this.state && this.state.lf) || 0) % L.length;
