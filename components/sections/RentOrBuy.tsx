@@ -1,6 +1,6 @@
 import type { ViewModel } from "../types";
 
-/* RENT OR BUY: split image panels, glass details */
+/* RENT OR BUY: photo and text side by side, zigzag */
 export default function RentOrBuy({ v }: { v: ViewModel }) {
   return (
     <section
@@ -45,229 +45,157 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
             Two ways to your next home. Compare them at a glance, then talk to us for the numbers on your budget.
           </p>
         </div>
-        <div className="rb-wrap" style={{ display: "flex", flexWrap: "wrap", gap: "16px" }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
           <article
-            className="rb-col es-zoomwrap"
             style={{
-              position: "relative",
-              minWidth: "300px",
-              height: "540px",
-              borderRadius: "32px",
+              display: "flex",
+              flexWrap: "wrap",
+              borderRadius: "28px",
               overflow: "hidden",
-              background: "#0E1116",
+              background: "#F6F4EF",
             }}
           >
-            <img
-              className="es-zoom"
-              src="/media/rent-living-day.jpg"
-              alt="Bright furnished living room with a balcony and green city view"
-              style={{
-                position: "absolute",
-                inset: "0",
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                objectPosition: "50% 60%",
-              }}
-            />
             <div
-              aria-hidden="true"
+              className="es-zoomwrap"
               style={{
-                position: "absolute",
-                inset: "0",
-                background:
-                  "linear-gradient(180deg, rgba(10,12,16,0.18) 0%, rgba(10,12,16,0) 20%, rgba(10,12,16,0.62) 52%, rgba(10,12,16,0.88) 100%)",
-              }}
-            />
-            <div
-              style={{
-                position: "absolute",
-                top: "22px",
-                left: "22px",
-                right: "22px",
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "center",
-                gap: "12px",
+                flex: "1.15 1 420px",
+                minWidth: "0",
+                minHeight: "min(420px, 72vw)",
+                position: "relative",
+                overflow: "hidden",
               }}
             >
-              <span
-                className="glass"
+              <img
+                className="es-zoom"
+                src="/media/rent-living-day.jpg"
+                alt="Bright furnished living room with a balcony and green city view"
                 style={{
-                  padding: "9px 18px",
-                  borderRadius: "999px",
-                  fontSize: "14px",
-                  fontWeight: "500",
-                  color: "#FFFFFF",
+                  position: "absolute",
+                  inset: "0",
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "cover",
+                  objectPosition: "50% 62%",
                 }}
-              >
-                Rent
-              </span>
-              <span
-                className="glass"
-                style={{ padding: "9px 16px", borderRadius: "999px", fontSize: "13px", color: "#FFFFFF" }}
-              >
-                From <strong style={{ fontWeight: "500" }}>₹ 15K / month</strong>
-              </span>
+              />
             </div>
             <div
+              className="m-rb-body"
               style={{
-                position: "absolute",
-                left: "30px",
-                right: "30px",
-                bottom: "30px",
-                color: "#FFFFFF",
+                flex: "1 1 380px",
+                minWidth: "0",
+                boxSizing: "border-box",
+                padding: "44px 48px",
                 display: "flex",
                 flexDirection: "column",
-                gap: "14px",
+                justifyContent: "center",
+                gap: "18px",
               }}
             >
+              <p style={{ margin: "0", fontSize: "15px", color: "#6E6A67" }}>
+                From <strong style={{ fontSize: "22px", fontWeight: "600", color: "#1C1C1E" }}>₹15K</strong> / month
+              </p>
               <h3
                 style={{
                   margin: "0",
-                  fontSize: "44px",
-                  lineHeight: "1",
+                  fontSize: "min(38px, 8vw)",
+                  lineHeight: "1.15",
                   fontWeight: "300",
-                  letterSpacing: "-0.03em",
-                  textShadow: "0 2px 16px rgba(0,0,0,0.35)",
+                  letterSpacing: "-0.02em",
                 }}
               >
                 Rent a home
               </h3>
-              <p
-                style={{
-                  margin: "0",
-                  fontSize: "15px",
-                  fontWeight: "300",
-                  lineHeight: "1.6",
-                  color: "rgba(255,255,255,0.9)",
-                  maxWidth: "460px",
-                }}
-              >
+              <p style={{ margin: "0", fontSize: "16px", fontWeight: "300", lineHeight: "1.7", color: "#3F3C3A" }}>
                 Just a deposit and monthly rent. Stay flexible while you settle in.
               </p>
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
-                <span
-                  className="glass-dark"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "7px",
-                    padding: "8px 14px",
-                    borderRadius: "999px",
-                    fontSize: "13px",
-                    fontWeight: "400",
-                    color: "#FFFFFF",
-                  }}
-                >
+              <ul
+                style={{
+                  margin: "0",
+                  padding: "0",
+                  listStyle: "none",
+                  display: "flex",
+                  flexDirection: "column",
+                  gap: "10px",
+                }}
+              >
+                <li style={{ display: "flex", gap: "10px", fontSize: "15px", lineHeight: "1.5" }}>
                   <svg
-                    width="14"
-                    height="14"
+                    width="16"
+                    height="16"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#FFFFFF"
+                    stroke="#AC9F96"
                     strokeWidth="2.2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                     aria-hidden="true"
+                    style={{ flex: "none", marginTop: "3px" }}
                   >
                     <path d="M5 12l4 4 10-10" />
                   </svg>
-                  Low upfront cost
-                </span>
-                <span
-                  className="glass-dark"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "7px",
-                    padding: "8px 14px",
-                    borderRadius: "999px",
-                    fontSize: "13px",
-                    fontWeight: "400",
-                    color: "#FFFFFF",
-                  }}
-                >
+                  <span>Low upfront cost</span>
+                </li>
+                <li style={{ display: "flex", gap: "10px", fontSize: "15px", lineHeight: "1.5" }}>
                   <svg
-                    width="14"
-                    height="14"
+                    width="16"
+                    height="16"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#FFFFFF"
+                    stroke="#AC9F96"
                     strokeWidth="2.2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                     aria-hidden="true"
+                    style={{ flex: "none", marginTop: "3px" }}
                   >
                     <path d="M5 12l4 4 10-10" />
                   </svg>
-                  Flexible 11-month terms
-                </span>
-                <span
-                  className="glass-dark"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "7px",
-                    padding: "8px 14px",
-                    borderRadius: "999px",
-                    fontSize: "13px",
-                    fontWeight: "400",
-                    color: "#FFFFFF",
-                  }}
-                >
+                  <span>Flexible 11-month terms</span>
+                </li>
+                <li style={{ display: "flex", gap: "10px", fontSize: "15px", lineHeight: "1.5" }}>
                   <svg
-                    width="14"
-                    height="14"
+                    width="16"
+                    height="16"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#FFFFFF"
+                    stroke="#AC9F96"
                     strokeWidth="2.2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                     aria-hidden="true"
+                    style={{ flex: "none", marginTop: "3px" }}
                   >
                     <path d="M5 12l4 4 10-10" />
                   </svg>
-                  Best under 3 years
-                </span>
-                <span
-                  className="glass-dark"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "7px",
-                    padding: "8px 14px",
-                    borderRadius: "999px",
-                    fontSize: "13px",
-                    fontWeight: "400",
-                    color: "#FFFFFF",
-                  }}
-                >
+                  <span>Best under 3 years</span>
+                </li>
+                <li style={{ display: "flex", gap: "10px", fontSize: "15px", lineHeight: "1.5" }}>
                   <svg
-                    width="14"
-                    height="14"
+                    width="16"
+                    height="16"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#FFFFFF"
+                    stroke="#AC9F96"
                     strokeWidth="2.2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                     aria-hidden="true"
+                    style={{ flex: "none", marginTop: "3px" }}
                   >
                     <path d="M5 12l4 4 10-10" />
                   </svg>
-                  Verified, ready-to-move homes
-                </span>
-              </div>
+                  <span>Verified, ready-to-move homes</span>
+                </li>
+              </ul>
               <a
                 href="#enquiry"
                 style={{
                   alignSelf: "flex-start",
                   marginTop: "6px",
-                  background: "#FFFFFF",
-                  color: "#1C1C1E",
-                  padding: "14px 22px",
+                  background: "#1C1C1E",
+                  color: "#FFFFFF",
+                  padding: "14px 24px",
                   borderRadius: "999px",
                   fontSize: "14px",
                   fontWeight: "500",
@@ -278,227 +206,131 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
             </div>
           </article>
           <article
-            className="rb-col es-zoomwrap"
             style={{
-              position: "relative",
-              minWidth: "300px",
-              height: "540px",
-              borderRadius: "32px",
+              display: "flex",
+              flexWrap: "wrap-reverse",
+              borderRadius: "28px",
               overflow: "hidden",
-              background: "#0E1116",
+              background: "#F6F4EF",
             }}
           >
-            <img
-              className="es-zoom"
-              src="/media/buy-home-day.jpg"
-              alt="Modern stone and wood home with an open gate and front garden in morning light"
-              style={{
-                position: "absolute",
-                inset: "0",
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                objectPosition: "50% 45%",
-              }}
-            />
             <div
-              aria-hidden="true"
+              className="m-rb-body"
               style={{
-                position: "absolute",
-                inset: "0",
-                background:
-                  "linear-gradient(180deg, rgba(10,12,16,0.18) 0%, rgba(10,12,16,0) 20%, rgba(10,12,16,0.62) 52%, rgba(10,12,16,0.88) 100%)",
-              }}
-            />
-            <div
-              style={{
-                position: "absolute",
-                top: "22px",
-                left: "22px",
-                right: "22px",
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "center",
-                gap: "12px",
-              }}
-            >
-              <span
-                className="glass"
-                style={{
-                  padding: "9px 18px",
-                  borderRadius: "999px",
-                  fontSize: "14px",
-                  fontWeight: "500",
-                  color: "#FFFFFF",
-                }}
-              >
-                Buy
-              </span>
-              <span
-                className="glass"
-                style={{ padding: "9px 16px", borderRadius: "999px", fontSize: "13px", color: "#FFFFFF" }}
-              >
-                From <strong style={{ fontWeight: "500" }}>₹ 25 Lakh</strong>
-              </span>
-            </div>
-            <div
-              style={{
-                position: "absolute",
-                left: "30px",
-                right: "30px",
-                bottom: "30px",
-                color: "#FFFFFF",
+                flex: "1 1 380px",
+                minWidth: "0",
+                boxSizing: "border-box",
+                padding: "44px 48px",
                 display: "flex",
                 flexDirection: "column",
-                gap: "14px",
+                justifyContent: "center",
+                gap: "18px",
               }}
             >
+              <p style={{ margin: "0", fontSize: "15px", color: "#6E6A67" }}>
+                From <strong style={{ fontSize: "22px", fontWeight: "600", color: "#1C1C1E" }}>₹25 Lakh</strong>
+              </p>
               <h3
                 style={{
                   margin: "0",
-                  fontSize: "44px",
-                  lineHeight: "1",
+                  fontSize: "min(38px, 8vw)",
+                  lineHeight: "1.15",
                   fontWeight: "300",
-                  letterSpacing: "-0.03em",
-                  textShadow: "0 2px 16px rgba(0,0,0,0.35)",
+                  letterSpacing: "-0.02em",
                 }}
               >
                 Own your home
               </h3>
-              <p
-                style={{
-                  margin: "0",
-                  fontSize: "15px",
-                  fontWeight: "300",
-                  lineHeight: "1.6",
-                  color: "rgba(255,255,255,0.9)",
-                  maxWidth: "460px",
-                }}
-              >
+              <p style={{ margin: "0", fontSize: "16px", fontWeight: "300", lineHeight: "1.7", color: "#3F3C3A" }}>
                 Your EMI builds an asset in your name, for the long run.
               </p>
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
-                <span
-                  className="glass-dark"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "7px",
-                    padding: "8px 14px",
-                    borderRadius: "999px",
-                    fontSize: "13px",
-                    fontWeight: "400",
-                    color: "#FFFFFF",
-                  }}
-                >
+              <ul
+                style={{
+                  margin: "0",
+                  padding: "0",
+                  listStyle: "none",
+                  display: "flex",
+                  flexDirection: "column",
+                  gap: "10px",
+                }}
+              >
+                <li style={{ display: "flex", gap: "10px", fontSize: "15px", lineHeight: "1.5" }}>
                   <svg
-                    width="14"
-                    height="14"
+                    width="16"
+                    height="16"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#FFFFFF"
+                    stroke="#AC9F96"
                     strokeWidth="2.2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                     aria-hidden="true"
+                    style={{ flex: "none", marginTop: "3px" }}
                   >
                     <path d="M5 12l4 4 10-10" />
                   </svg>
-                  Builds your own asset
-                </span>
-                <span
-                  className="glass-dark"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "7px",
-                    padding: "8px 14px",
-                    borderRadius: "999px",
-                    fontSize: "13px",
-                    fontWeight: "400",
-                    color: "#FFFFFF",
-                  }}
-                >
+                  <span>Down Payment + Flexible EMI</span>
+                </li>
+                <li style={{ display: "flex", gap: "10px", fontSize: "15px", lineHeight: "1.5" }}>
                   <svg
-                    width="14"
-                    height="14"
+                    width="16"
+                    height="16"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#FFFFFF"
+                    stroke="#AC9F96"
                     strokeWidth="2.2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                     aria-hidden="true"
+                    style={{ flex: "none", marginTop: "3px" }}
                   >
                     <path d="M5 12l4 4 10-10" />
                   </svg>
-                  Home-loan tax benefits
-                </span>
-                <span
-                  className="glass-dark"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "7px",
-                    padding: "8px 14px",
-                    borderRadius: "999px",
-                    fontSize: "13px",
-                    fontWeight: "400",
-                    color: "#FFFFFF",
-                  }}
-                >
+                  <span>Builds your own asset</span>
+                </li>
+                <li style={{ display: "flex", gap: "10px", fontSize: "15px", lineHeight: "1.5" }}>
                   <svg
-                    width="14"
-                    height="14"
+                    width="16"
+                    height="16"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#FFFFFF"
+                    stroke="#AC9F96"
                     strokeWidth="2.2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                     aria-hidden="true"
+                    style={{ flex: "none", marginTop: "3px" }}
                   >
                     <path d="M5 12l4 4 10-10" />
                   </svg>
-                  Best for 5+ years
-                </span>
-                <span
-                  className="glass-dark"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "7px",
-                    padding: "8px 14px",
-                    borderRadius: "999px",
-                    fontSize: "13px",
-                    fontWeight: "400",
-                    color: "#FFFFFF",
-                  }}
-                >
+                  <span>Home-loan tax benefits</span>
+                </li>
+                <li style={{ display: "flex", gap: "10px", fontSize: "15px", lineHeight: "1.5" }}>
                   <svg
-                    width="14"
-                    height="14"
+                    width="16"
+                    height="16"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#FFFFFF"
+                    stroke="#AC9F96"
                     strokeWidth="2.2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                     aria-hidden="true"
+                    style={{ flex: "none", marginTop: "3px" }}
                   >
                     <path d="M5 12l4 4 10-10" />
                   </svg>
-                  Value appreciation over time
-                </span>
-              </div>
+                  <span>Best for 5+ years</span>
+                </li>
+              </ul>
               <a
                 href="#enquiry"
                 style={{
                   alignSelf: "flex-start",
                   marginTop: "6px",
-                  background: "#FFFFFF",
-                  color: "#1C1C1E",
-                  padding: "14px 22px",
+                  background: "#1C1C1E",
+                  color: "#FFFFFF",
+                  padding: "14px 24px",
                   borderRadius: "999px",
                   fontSize: "14px",
                   fontWeight: "500",
@@ -506,6 +338,30 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               >
                 Explore homes to buy
               </a>
+            </div>
+            <div
+              className="es-zoomwrap"
+              style={{
+                flex: "1.15 1 420px",
+                minWidth: "0",
+                minHeight: "min(420px, 72vw)",
+                position: "relative",
+                overflow: "hidden",
+              }}
+            >
+              <img
+                className="es-zoom"
+                src="/media/buy-home-day.jpg"
+                alt="Modern stone and wood home with an open gate and front garden in morning light"
+                style={{
+                  position: "absolute",
+                  inset: "0",
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "cover",
+                  objectPosition: "50% 45%",
+                }}
+              />
             </div>
           </article>
         </div>

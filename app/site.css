@@ -405,6 +405,9 @@ textarea.es-line {
     padding-left: 20px !important;
     padding-right: 20px !important;
   }
+  .m-rb-body {
+    padding: 30px 24px 34px !important;
+  }
   .m-own-body {
     padding: 32px 24px !important;
   }
