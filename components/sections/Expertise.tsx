@@ -95,7 +95,7 @@ export default function Expertise({ v }: { v: ViewModel }) {
             borderBottom: "1px solid rgba(255,255,255,0.1)",
           }}
         >
-          <span>OUR EXPERTISE & SERVICES</span>
+          <span>EXPERTISE & SERVICES</span>
           <span className="m-hide" style={{ display: "flex", alignItems: "center", gap: "8px" }}>
             SCROLL OVER THE IMAGE TO EXPLORE
             <svg
@@ -316,7 +316,7 @@ export default function Expertise({ v }: { v: ViewModel }) {
               {v.galNum}
             </span>
             <span style={{ fontSize: "22px", fontWeight: "300", letterSpacing: "-0.01em" }}>{v.galTitle}</span>
-            <span style={{ fontSize: "12px", color: "rgba(255,255,255,0.5)" }}>{v.galRoom}</span>
+            <span style={{ fontSize: "12px", color: "rgba(255,255,255,0.5)" }}>{v.galFoot}</span>
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
             <button

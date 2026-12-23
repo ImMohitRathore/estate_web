@@ -8,7 +8,7 @@ export default function WhyChooseUs({ v }: { v: ViewModel }) {
       id="why"
       ref={v.whyRef}
       aria-label="Why choose us"
-      style={{ position: "relative", height: "3780px", background: "#0A0B0E", color: "#FFFFFF" }}
+      style={{ position: "relative", height: "4536px", background: "#0A0B0E", color: "#FFFFFF" }}
     >
       <div
         ref={v.whyStageRef}
@@ -185,7 +185,7 @@ export default function WhyChooseUs({ v }: { v: ViewModel }) {
                           whiteSpace: "nowrap",
                         }}
                       >
-                        One stop complete real estate solution.
+                        One-stop real estate solutions!
                       </h2>
                       <p
                         style={{
@@ -197,7 +197,8 @@ export default function WhyChooseUs({ v }: { v: ViewModel }) {
                           color: "rgba(255,255,255,0.75)",
                         }}
                       >
-                        Eight working principles behind every deal we close.
+                        Ten guiding principles that define our expertise and approach to delivering exceptional real
+                        estate solutions.
                       </p>
                     </>
                   ) : null}

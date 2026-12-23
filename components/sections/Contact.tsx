@@ -65,9 +65,16 @@ export default function Contact({ v }: { v: ViewModel }) {
             CONTACT US
           </span>
           <h2
-            style={{ margin: "0", fontSize: "38px", lineHeight: "1.15", fontWeight: "300", letterSpacing: "-0.02em" }}
+            style={{
+              margin: "0",
+              fontSize: "38px",
+              lineHeight: "1.15",
+              fontWeight: "300",
+              letterSpacing: "0.01em",
+              textTransform: "uppercase",
+            }}
           >
-            Let's find your star property.
+            Let’s find your star property!
           </h2>
           <div
             style={{
@@ -469,7 +476,7 @@ export default function Contact({ v }: { v: ViewModel }) {
                 required={true}
                 autoComplete="name"
                 className="es-line"
-                placeholder="Your name"
+                placeholder="Your Name"
               />
             </label>
             <label

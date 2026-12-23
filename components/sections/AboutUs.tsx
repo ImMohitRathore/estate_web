@@ -1,5 +1,24 @@
 import type { ViewModel } from "../types";
 
+const VALUES = [
+  { t: "Integrity & transparency", d: "Honest communication, ethical practices and clarity in every interaction." },
+  { t: "Customer-centric approach", d: "Understanding individual needs, preferences and objectives." },
+  {
+    t: "Expertise & market knowledge",
+    d: "Applying industry knowledge and market insights to guide informed decisions.",
+  },
+  { t: "Professional excellence", d: "Upholding high standards of quality, discipline and professionalism." },
+  { t: "Proactive approach", d: "Understanding requirements and providing timely, effective assistance." },
+  {
+    t: "Value-focused solutions",
+    d: "Identifying suitable opportunities with a focus on practical and long-term value.",
+  },
+  {
+    t: "Long-term perspective",
+    d: "Recognising the lasting impact of real estate decisions and valuing sustainable, future-focused business practices.",
+  },
+];
+
 /* WHO WE ARE / VALUES / PHILOSOPHY: editorial zigzag on warm ivory */
 export default function AboutUs({ v }: { v: ViewModel }) {
   return (
@@ -39,7 +58,7 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                 color: "transparent",
               }}
             >
-              About us.
+              About us
             </h2>
             <p
               style={{
@@ -50,8 +69,9 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.72)",
               }}
             >
-              <strong style={{ fontWeight: "500", color: "#F6F4EF" }}>ESTATE STARS</strong> is a RERA-Registered Real
-              Estate Consultancy & Advisory Firm, delivering comprehensive real estate solutions across Pune & Mumbai.
+              Established in 2024, <strong style={{ fontWeight: "500", color: "#F6F4EF" }}>ESTATE STARS</strong> is a
+              RERA-Registered Real Estate Consultancy & Advisory Firm, delivering comprehensive real estate solutions
+              across Pune & Mumbai, Maharashtra.
             </p>
             <p
               style={{
@@ -62,9 +82,9 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.72)",
               }}
             >
-              Backed by market expertise, industry knowledge and strategic connections, we provide professional
-              advisory, verified properties and exclusive opportunities across residential, commercial, industrial and
-              land segments.
+              Backed by market expertise, industry knowledge and strategic connections, we offer professional advisory,
+              verified properties and exclusive opportunities across residential, commercial, industrial and land
+              segments.
             </p>
             <p
               style={{
@@ -75,24 +95,30 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.72)",
               }}
             >
-              Driven by trust, transparency and professional excellence, our mission is to create lasting value for
-              customers, stakeholders and the community through innovative, sustainable and ethical real estate
-              practices.
+              Our commitment is to redefine the real estate experience through exceptional services, innovative
+              solutions and customer-focused practices, while promoting sustainable, eco-friendly development and
+              creating lasting value for customers, stakeholders and the community.
             </p>
-            <a
-              href="#enquiry"
+            <button
+              type="button"
+              onClick={v.knowTgl}
+              aria-expanded={v.knowOpen}
               style={{
                 alignSelf: "flex-start",
                 marginTop: "6px",
+                padding: "13px 24px",
+                borderRadius: "999px",
+                border: "1px solid rgba(201,183,156,0.55)",
+                background: "transparent",
+                color: "#F6F4EF",
+                fontFamily: "inherit",
                 fontSize: "14px",
                 fontWeight: "500",
-                color: "#F6F4EF",
-                borderBottom: "1px solid #F6F4EF",
-                paddingBottom: "4px",
+                cursor: "pointer",
               }}
             >
-              Start a conversation
-            </a>
+              {v.knowLbl}
+            </button>
           </div>
           <figure
             className="es-zoomwrap"
@@ -119,6 +145,78 @@ export default function AboutUs({ v }: { v: ViewModel }) {
             />
           </figure>
         </div>
+        {v.knowOpen ? (
+          <div
+            className="es-rise"
+            style={{
+              display: "flex",
+              flexWrap: "wrap",
+              gap: "28px 72px",
+              alignItems: "flex-start",
+              padding: "44px 0",
+              borderTop: "1px solid rgba(201,183,156,0.35)",
+              borderBottom: "1px solid rgba(201,183,156,0.35)",
+            }}
+          >
+            <div
+              style={{
+                flex: "1 1 300px",
+                minWidth: "0",
+                maxWidth: "470px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "10px",
+              }}
+            >
+              <h3
+                style={{
+                  margin: "0",
+                  fontSize: "30px",
+                  lineHeight: "1.2",
+                  fontWeight: "300",
+                  letterSpacing: "0.05em",
+                  textTransform: "uppercase",
+                  color: "#F6F4EF",
+                }}
+              >
+                Sahil Sasar
+              </h3>
+              <p style={{ margin: "0", fontSize: "14px", letterSpacing: "0.06em", color: "#C9B79C" }}>
+                Founder & Director
+              </p>
+            </div>
+            <div style={{ flex: "1 1 460px", minWidth: "0", display: "flex", flexDirection: "column", gap: "18px" }}>
+              <p
+                style={{
+                  margin: "0",
+                  fontSize: "15px",
+                  fontWeight: "300",
+                  lineHeight: "1.8",
+                  color: "rgba(255,255,255,0.72)",
+                }}
+              >
+                Sahil Sasar is an entrepreneur and real estate expert with strong market knowledge and hands-on industry
+                experience across Pune & Mumbai, Maharashtra. Driven by his entrepreneurial vision, he established
+                ESTATE STARS to deliver professional real estate advisory, integrated solutions and transparent
+                services.
+              </p>
+              <p
+                style={{
+                  margin: "0",
+                  fontSize: "15px",
+                  fontWeight: "300",
+                  lineHeight: "1.8",
+                  color: "rgba(255,255,255,0.72)",
+                }}
+              >
+                With expertise in land acquisition, residential and commercial transactions, and real estate
+                development, he focuses on identifying valuable opportunities and creating lasting value. His vision is
+                to simplify the real estate experience, transform industry practices through innovative solutions,
+                elevate service standards and promote sustainable, environmentally responsible development.
+              </p>
+            </div>
+          </div>
+        ) : null}
         <div
           className="es-rise"
           style={{ display: "flex", flexWrap: "wrap-reverse", gap: "48px 72px", alignItems: "flex-start" }}
@@ -159,7 +257,7 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                 color: "transparent",
               }}
             >
-              Our values.
+              Our values
             </h2>
             <p
               style={{
@@ -171,200 +269,43 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                 maxWidth: "460px",
               }}
             >
-              The principles behind every requirement we take on, big or small.
+              The core principles that shape our approach to real estate.
             </p>
             <ul
               style={{ margin: "0", padding: "0", listStyle: "none", borderBottom: "1px solid rgba(255,255,255,0.14)" }}
             >
-              <li
-                style={{
-                  padding: "18px 0",
-                  borderTop: "1px solid rgba(255,255,255,0.14)",
-                  display: "grid",
-                  gridTemplateColumns: "34px 1fr",
-                  gap: "4px 14px",
-                }}
-              >
-                <span style={{ gridRow: "span 2", fontSize: "12px", color: "#C9B79C", paddingTop: "3px" }}>01</span>
-                <span
+              {VALUES.map((val, i) => (
+                <li
+                  key={val.t}
                   style={{
-                    fontSize: "15px",
-                    fontWeight: "500",
-                    color: "#F6F4EF",
-                    textTransform: "uppercase",
-                    letterSpacing: "0.06em",
+                    padding: "18px 0",
+                    borderTop: "1px solid rgba(255,255,255,0.14)",
+                    display: "grid",
+                    gridTemplateColumns: "34px 1fr",
+                    gap: "4px 14px",
                   }}
                 >
-                  Expert guidance
-                </span>
-                <span
-                  style={{ fontSize: "14px", fontWeight: "300", lineHeight: "1.65", color: "rgba(255,255,255,0.6)" }}
-                >
-                  Practical advice shaped by market fundamentals and your exact requirement.
-                </span>
-              </li>
-              <li
-                style={{
-                  padding: "18px 0",
-                  borderTop: "1px solid rgba(255,255,255,0.14)",
-                  display: "grid",
-                  gridTemplateColumns: "34px 1fr",
-                  gap: "4px 14px",
-                }}
-              >
-                <span style={{ gridRow: "span 2", fontSize: "12px", color: "#C9B79C", paddingTop: "3px" }}>02</span>
-                <span
-                  style={{
-                    fontSize: "15px",
-                    fontWeight: "500",
-                    color: "#F6F4EF",
-                    textTransform: "uppercase",
-                    letterSpacing: "0.06em",
-                  }}
-                >
-                  Market insight
-                </span>
-                <span
-                  style={{ fontSize: "14px", fontWeight: "300", lineHeight: "1.65", color: "rgba(255,255,255,0.6)" }}
-                >
-                  Locations, pricing, demand and potential, read clearly before you decide.
-                </span>
-              </li>
-              <li
-                style={{
-                  padding: "18px 0",
-                  borderTop: "1px solid rgba(255,255,255,0.14)",
-                  display: "grid",
-                  gridTemplateColumns: "34px 1fr",
-                  gap: "4px 14px",
-                }}
-              >
-                <span style={{ gridRow: "span 2", fontSize: "12px", color: "#C9B79C", paddingTop: "3px" }}>03</span>
-                <span
-                  style={{
-                    fontSize: "15px",
-                    fontWeight: "500",
-                    color: "#F6F4EF",
-                    textTransform: "uppercase",
-                    letterSpacing: "0.06em",
-                  }}
-                >
-                  Proactive approach
-                </span>
-                <span
-                  style={{ fontSize: "14px", fontWeight: "300", lineHeight: "1.65", color: "rgba(255,255,255,0.6)" }}
-                >
-                  We take the initiative on every requirement instead of waiting for it.
-                </span>
-              </li>
-              <li
-                style={{
-                  padding: "18px 0",
-                  borderTop: "1px solid rgba(255,255,255,0.14)",
-                  display: "grid",
-                  gridTemplateColumns: "34px 1fr",
-                  gap: "4px 14px",
-                }}
-              >
-                <span style={{ gridRow: "span 2", fontSize: "12px", color: "#C9B79C", paddingTop: "3px" }}>04</span>
-                <span
-                  style={{
-                    fontSize: "15px",
-                    fontWeight: "500",
-                    color: "#F6F4EF",
-                    textTransform: "uppercase",
-                    letterSpacing: "0.06em",
-                  }}
-                >
-                  Trust & transparency
-                </span>
-                <span
-                  style={{ fontSize: "14px", fontWeight: "300", lineHeight: "1.65", color: "rgba(255,255,255,0.6)" }}
-                >
-                  Clear terms, honest communication and no surprises along the way.
-                </span>
-              </li>
-              <li
-                style={{
-                  padding: "18px 0",
-                  borderTop: "1px solid rgba(255,255,255,0.14)",
-                  display: "grid",
-                  gridTemplateColumns: "34px 1fr",
-                  gap: "4px 14px",
-                }}
-              >
-                <span style={{ gridRow: "span 2", fontSize: "12px", color: "#C9B79C", paddingTop: "3px" }}>05</span>
-                <span
-                  style={{
-                    fontSize: "15px",
-                    fontWeight: "500",
-                    color: "#F6F4EF",
-                    textTransform: "uppercase",
-                    letterSpacing: "0.06em",
-                  }}
-                >
-                  Value creation
-                </span>
-                <span
-                  style={{ fontSize: "14px", fontWeight: "300", lineHeight: "1.65", color: "rgba(255,255,255,0.6)" }}
-                >
-                  We look for the outcome that creates real value, not just a closed deal.
-                </span>
-              </li>
-              <li
-                style={{
-                  padding: "18px 0",
-                  borderTop: "1px solid rgba(255,255,255,0.14)",
-                  display: "grid",
-                  gridTemplateColumns: "34px 1fr",
-                  gap: "4px 14px",
-                }}
-              >
-                <span style={{ gridRow: "span 2", fontSize: "12px", color: "#C9B79C", paddingTop: "3px" }}>06</span>
-                <span
-                  style={{
-                    fontSize: "15px",
-                    fontWeight: "500",
-                    color: "#F6F4EF",
-                    textTransform: "uppercase",
-                    letterSpacing: "0.06em",
-                  }}
-                >
-                  Professionalism
-                </span>
-                <span
-                  style={{ fontSize: "14px", fontWeight: "300", lineHeight: "1.65", color: "rgba(255,255,255,0.6)" }}
-                >
-                  Discipline, confidentiality and respect for every stakeholder.
-                </span>
-              </li>
-              <li
-                style={{
-                  padding: "18px 0",
-                  borderTop: "1px solid rgba(255,255,255,0.14)",
-                  display: "grid",
-                  gridTemplateColumns: "34px 1fr",
-                  gap: "4px 14px",
-                }}
-              >
-                <span style={{ gridRow: "span 2", fontSize: "12px", color: "#C9B79C", paddingTop: "3px" }}>07</span>
-                <span
-                  style={{
-                    fontSize: "15px",
-                    fontWeight: "500",
-                    color: "#F6F4EF",
-                    textTransform: "uppercase",
-                    letterSpacing: "0.06em",
-                  }}
-                >
-                  Best deal
-                </span>
-                <span
-                  style={{ fontSize: "14px", fontWeight: "300", lineHeight: "1.65", color: "rgba(255,255,255,0.6)" }}
-                >
-                  The right price, every time: fair market value for every property, every deal.
-                </span>
-              </li>
+                  <span
+                    style={{ gridRow: "span 2", fontSize: "12px", color: "#C9B79C", paddingTop: "3px" }}
+                  >{`0${i + 1}`}</span>
+                  <span
+                    style={{
+                      fontSize: "15px",
+                      fontWeight: "500",
+                      color: "#F6F4EF",
+                      textTransform: "uppercase",
+                      letterSpacing: "0.06em",
+                    }}
+                  >
+                    {val.t}
+                  </span>
+                  <span
+                    style={{ fontSize: "14px", fontWeight: "300", lineHeight: "1.65", color: "rgba(255,255,255,0.6)" }}
+                  >
+                    {val.d}
+                  </span>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

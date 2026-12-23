@@ -59,8 +59,8 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           >
             <img
               className="es-zoom"
-              src="/media/w_h11.jpg"
-              alt="Cozy living room with soft light, a sofa and a wooden chest"
+              src="/media/rent-living-day.jpg"
+              alt="Bright furnished living room with a balcony and green city view"
               style={{
                 position: "absolute",
                 inset: "0",
@@ -76,7 +76,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 position: "absolute",
                 inset: "0",
                 background:
-                  "linear-gradient(180deg, rgba(10,12,16,0.18) 0%, rgba(10,12,16,0) 22%, rgba(10,12,16,0) 52%, rgba(10,12,16,0.72) 100%)",
+                  "linear-gradient(180deg, rgba(10,12,16,0.18) 0%, rgba(10,12,16,0) 20%, rgba(10,12,16,0.62) 52%, rgba(10,12,16,0.88) 100%)",
               }}
             />
             <div
@@ -290,15 +290,15 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           >
             <img
               className="es-zoom"
-              src="/media/buy-villa-night.jpg"
-              alt="Modern villa with warm lights and a reflecting pool at dusk"
+              src="/media/buy-home-day.jpg"
+              alt="Modern stone and wood home with an open gate and front garden in morning light"
               style={{
                 position: "absolute",
                 inset: "0",
                 width: "100%",
                 height: "100%",
                 objectFit: "cover",
-                objectPosition: "40% 62%",
+                objectPosition: "50% 45%",
               }}
             />
             <div
@@ -307,7 +307,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 position: "absolute",
                 inset: "0",
                 background:
-                  "linear-gradient(180deg, rgba(10,12,16,0.18) 0%, rgba(10,12,16,0) 22%, rgba(10,12,16,0) 52%, rgba(10,12,16,0.72) 100%)",
+                  "linear-gradient(180deg, rgba(10,12,16,0.18) 0%, rgba(10,12,16,0) 20%, rgba(10,12,16,0.62) 52%, rgba(10,12,16,0.88) 100%)",
               }}
             />
             <div

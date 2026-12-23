@@ -79,7 +79,8 @@ export default function LookingFor({ v }: { v: ViewModel }) {
                 color: "#3F3C3A",
               }}
             >
-              Verified options across Pune & Mumbai, with one team guiding every step.
+              Your One-Stop Destination for Verified, Exclusive & Premium Properties Across Land, Residential,
+              Commercial & Industrial Segments in Pune & Mumbai, Maharashtra, India.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
               {v.lfChips.map((c: any, cIdx: number) => (

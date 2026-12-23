@@ -79,10 +79,11 @@ export default function Owners({ v }: { v: ViewModel }) {
             style={{
               position: "absolute",
               left: "22px",
-              right: "22px",
+              maxWidth: "calc(100% - 44px)",
+              boxSizing: "border-box",
               bottom: "22px",
-              borderRadius: "22px",
-              padding: "20px 22px",
+              borderRadius: "20px",
+              padding: "16px 20px",
               color: "#FFFFFF",
               display: "flex",
               flexDirection: "column",
@@ -233,14 +234,14 @@ export default function Owners({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.7)",
               }}
             >
-              Your name
+              Your Name
               <input
                 type="text"
                 name="name"
                 required={true}
                 autoComplete="name"
                 className="es-own-in"
-                placeholder="Full name"
+                placeholder="Full Name"
                 style={{
                   height: "44px",
                   border: "1px solid rgba(255,255,255,0.2)",
@@ -262,7 +263,7 @@ export default function Owners({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.7)",
               }}
             >
-              Mobile number
+              Mobile Number
               <input
                 type="tel"
                 name="phone"
@@ -292,7 +293,7 @@ export default function Owners({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.7)",
               }}
             >
-              Property details
+              Property Details
               <textarea
                 rows={4}
                 name="message"

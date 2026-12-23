@@ -89,13 +89,11 @@ export default function Properties({ v }: { v: ViewModel }) {
                 color: "#FFFFFF",
               }}
             >
-              Spaces for every ambition. <span style={{ color: "#AC9F96" }}>Starting rates at a glance.</span>
+              Spaces for every ambition.{" "}
+              <span style={{ display: "block", color: "#AC9F96" }}>Starting rates at a glance.</span>
             </h2>
           </div>
-          <div
-            className="esp-dealrow"
-            style={{ flex: "0 0 auto", display: "flex", alignItems: "center", gap: "14px" }}
-          >
+          <div className="esp-dealrow" style={{ flex: "0 0 auto", display: "flex", alignItems: "center", gap: "14px" }}>
             <span style={{ fontSize: "14px", color: "rgba(255,255,255,0.7)", whiteSpace: "nowrap" }}>Looking to</span>
             <div
               role="tablist"
@@ -430,7 +428,8 @@ export default function Properties({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.5)",
               }}
             >
-              Note: Indicative rates may vary based on location, project type, property size, construction stage &amp; furnishing status.
+              Note: Indicative rates may vary based on location, project type, property size, construction stage &amp;
+              furnishing status.
             </p>
           </div>
         </div>

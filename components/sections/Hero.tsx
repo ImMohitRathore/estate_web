@@ -71,20 +71,23 @@ export default function Hero({ v }: { v: ViewModel }) {
             fontWeight: "500",
           }}
         >
-          <a href="#about" style={{ color: "#1C1C1E", padding: "10px 16px", borderRadius: "999px" }}>
-            About
-          </a>
-          <a href="#enquiry" style={{ color: "#1C1C1E", padding: "10px 16px", borderRadius: "999px" }}>
-            Site Visit
-          </a>
           <a href="#properties" style={{ color: "#1C1C1E", padding: "10px 16px", borderRadius: "999px" }}>
             Properties
           </a>
+          <a href="#who-we-are" style={{ color: "#1C1C1E", padding: "10px 16px", borderRadius: "999px" }}>
+            About
+          </a>
+          <a href="#rent-or-buy" style={{ color: "#1C1C1E", padding: "10px 16px", borderRadius: "999px" }}>
+            Compare
+          </a>
+          <a href="#interiors" style={{ color: "#1C1C1E", padding: "10px 16px", borderRadius: "999px" }}>
+            Services
+          </a>
           <a href="#owners" style={{ color: "#1C1C1E", padding: "10px 16px", borderRadius: "999px" }}>
-            Owners
+            Owner
           </a>
           <a href="#why" style={{ color: "#1C1C1E", padding: "10px 16px", borderRadius: "999px" }}>
-            Why us
+            Why Us
           </a>
           <a href="#contact" style={{ color: "#1C1C1E", padding: "10px 16px", borderRadius: "999px" }}>
             Contact

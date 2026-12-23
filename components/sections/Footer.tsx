@@ -34,7 +34,9 @@ export default function Footer({ v }: { v: ViewModel }) {
               color: "rgba(255,255,255,0.62)",
             }}
           >
-            RERA-Registered Real Estate Consultancy & Advisory Firm, delivering comprehensive real estate solutions.
+            RERA-Registered Real Estate Consultancy & Advisory Firm,
+            <br />
+            delivering comprehensive real estate solutions.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "12px", marginTop: "4px" }}>
             <a
@@ -176,20 +178,23 @@ export default function Footer({ v }: { v: ViewModel }) {
             >
               EXPLORE
             </p>
-            <a href="#about" style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>
-              About
-            </a>
-            <a href="#enquiry" style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>
-              Site Visit
-            </a>
             <a href="#properties" style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>
               Properties
             </a>
+            <a href="#who-we-are" style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>
+              About
+            </a>
+            <a href="#rent-or-buy" style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>
+              Compare
+            </a>
+            <a href="#interiors" style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>
+              Services
+            </a>
             <a href="#owners" style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>
-              Owners
+              Owner
             </a>
             <a href="#why" style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>
-              Why us
+              Why Us
             </a>
             <a href="#contact" style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>
               Contact
@@ -205,7 +210,7 @@ export default function Footer({ v }: { v: ViewModel }) {
                 fontWeight: "500",
               }}
             >
-              SERVICES
+              DEALING IN
             </p>
             <span style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>Plot</span>
             <span style={{ color: "rgba(255,255,255,0.72)", fontSize: "14px", lineHeight: "1.5" }}>Residential</span>

@@ -53,8 +53,9 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       const dt = Math.min(0.05, (now - this._t) / 1000);
       this._t = now;
       const el = this._mq;
-      if (el && el.children.length > 20) {
-        const unit = el.children[20].offsetLeft - el.children[0].offsetLeft;
+      const half = el ? el.children.length / 3 : 0;
+      if (el && half >= 1) {
+        const unit = el.children[half].offsetLeft - el.children[0].offsetLeft;
         this._x -= (110 + this._boost) * dt;
         if (unit > 0 && -this._x >= unit) this._x += unit;
         el.style.transform = "translate3d(" + this._x + "px,0,0)";
@@ -104,8 +105,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
           p: "₹50K",
           u: "onwards",
           rows: [R("Starting from", "₹50K", "/ Month"), R("Up to", "₹10 Lakh", "/ Month")],
-          img: "/media/villa-duplex.jpg",
-          alt: "Modern duplex villa with stone cladding and a landscaped front garden",
+          img: "/media/villa-pool-day.jpg",
+          alt: "Modern villa with a stone feature wall, glass balcony, pool and garden in daylight",
         },
         {
           name: "Commercial",
@@ -113,8 +114,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
           p: "₹50 / Sq.Ft.",
           u: "onwards",
           rows: [R("Starting from", "₹50", "/ Sq.Ft. / Month"), R("Up to", "₹500", "/ Sq.Ft. / Month")],
-          img: "/media/vp-commercial.jpg",
-          alt: "Glass commercial building with premium showrooms on the ground floor",
+          img: "/media/commercial-day.jpg",
+          alt: "Modern glass and stone commercial building with ground-floor showrooms in daylight",
         },
         {
           name: "Industrial",
@@ -151,8 +152,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
         p: "₹75 Lakh",
         u: "onwards",
         rows: [R("Starting from", "₹75 Lakh"), R("Up to", "₹50 Crore+")],
-        img: "/media/villa-duplex.jpg",
-        alt: "Modern duplex villa with stone cladding and a landscaped front garden",
+        img: "/media/villa-pool-day.jpg",
+        alt: "Modern villa with a stone feature wall, glass balcony, pool and garden in daylight",
       },
       {
         name: "Commercial",
@@ -160,8 +161,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
         p: "₹50 Lakh",
         u: "onwards",
         rows: [R("Starting from", "₹50 Lakh"), R("Up to", "₹50 Crore+")],
-        img: "/media/vp-commercial.jpg",
-        alt: "Glass commercial building with premium showrooms on the ground floor",
+        img: "/media/commercial-day.jpg",
+        alt: "Modern glass and stone commercial building with ground-floor showrooms in daylight",
       },
       {
         name: "Industrial",
@@ -187,14 +188,22 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
   _why() {
     const st = this.state || {};
     const P = [
-      ["Expert Guidance", "Experienced consultants guide you at every step."],
-      ["Market Insights", "Clear, current knowledge of Pune & Mumbai markets."],
-      ["Proactive Approach", "We move first, with shortlists, site visits and follow-ups, so you never have to chase."],
-      ["Best Deal", "Strong Bottom Price Assurance to get you the best value."],
-      ["Trust & Transparency", "Honest advice and clear communication, always."],
-      ["Professional Excellence", "Documentation, compliance and closing handled with care."],
-      ["Value Adding", "Every decision planned for long-term value, not just today's price."],
-      ["Seamless Execution", "Quick, on-time and stress-free, with every step handled smoothly from start to finish."],
+      ["Expert Guidance", "Professional guidance and informed assistance at every stage of your property journey."],
+      ["Market Insights", "In-depth market knowledge, property trends and emerging opportunities."],
+      ["Verified Opportunities", "Relevant property options carefully shortlisted to match your requirements."],
+      ["Proactive Approach", "Timely updates, relevant suggestions and consistent follow-ups."],
+      [
+        "Best Deals",
+        "Securing favourable deals through market expertise, effective negotiations and a customer-focused approach.",
+      ],
+      ["Trust & Transparency", "Honest communication, clear processes and transparent dealings."],
+      ["Professional Excellence", "High standards of service, accountability and professional conduct."],
+      ["Personalised Solutions", "Tailored property solutions aligned with your needs, budget and objectives."],
+      ["Value Creation", "Identifying opportunities that deliver meaningful value and long-term potential."],
+      [
+        "Seamless Execution",
+        "Coordinated assistance from initial discussions through documentation and transaction closure.",
+      ],
     ];
     const N = P.length + 2;
     this._wN = N;
@@ -276,16 +285,21 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
   }
   _lf() {
     const L = [
-      ["Plot", "/media/lf-plot-township.jpg", "Premium plotted township with landscaped roads, towers and hills behind"],
-      ["Apartment", "/media/apartment.jpg", "Tall premium residential tower overlooking green city"],
-      ["Retail shop", "/media/retail-wide.jpg", "Elegant boutique storefront with arched window"],
       [
-        "Showroom",
-        "/media/showroom-tower.jpg",
-        "Luxury glass tower with a double-height retail showroom at the base",
+        "Plot",
+        "/media/lf-plot-township.jpg",
+        "Premium plotted township with landscaped roads, towers and hills behind",
       ],
+      ["Apartment", "/media/apartment.jpg", "Tall premium residential tower overlooking green city"],
+      ["Bungalow", "/media/bungalow-lawn.jpg", "Premium modern bungalow with a landscaped garden and driveway"],
+      ["Retail Shop", "/media/retail-wide.jpg", "Elegant boutique storefront with arched window"],
+      ["Showroom", "/media/showroom-tower.jpg", "Luxury glass tower with a double-height retail showroom at the base"],
       ["Office", "/media/office.jpg", "Premium office with long desks and glass cabins"],
-      ["Warehouse", "/media/lf-warehouse-solar.jpg", "Large logistics park with solar-roof warehouses and trucks at the docks"],
+      [
+        "Warehouse",
+        "/media/lf-warehouse-solar.jpg",
+        "Large logistics park with solar-roof warehouses and trucks at the docks",
+      ],
     ];
     this._lfn = L.length;
     const i = ((this.state && this.state.lf) || 0) % L.length;
@@ -324,11 +338,11 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
     const G: any[] = [
       [
         "Comprehensive Real Estate Solutions",
-        "Invest · Buy · Sell · Lease",
+        "Invest • Buy • Sell • Rent • Lease",
         "/media/e01b.jpg",
         "Estate Stars consultant shaking hands with a client family in a city-view boardroom",
-        "Homes, offices, shops and showrooms across Pune and Mumbai, matched to your budget.",
-        ["Verified listings only", "Site visits arranged for you", "Deal handled end to end"],
+        "Verified, exclusive & premium property opportunities across land, residential, commercial & industrial segments in Pune & Mumbai, tailored to your needs.",
+        ["Verified Property Listings", "Exclusive Market Opportunities", "Expert Assistance from Search to Closure"],
       ],
       [
         "Dream Home Assistance",
@@ -381,8 +395,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       [
         "Property Management Solutions",
         "For owners",
-        "/media/e09.jpg",
-        "Furnished apartment ready for tenants",
+        "/media/property-management.jpg",
+        "Property manager walking two owners through a furnished apartment",
         "We look after your property, so you don't have to.",
         ["Tenant search and verification", "Rent collection and upkeep", "Regular inspections"],
       ],
@@ -468,6 +482,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       galNum: pad(i + 1) + " / " + pad(n),
       galTitle: G[i][0],
       galRoom: G[i][1],
+      galFoot: i === 0 ? G[0][1] : "",
       galDesc: G[i][4],
       galPts: G[i][5].map((t) => ({ t: t })),
       galSvcNum: pad(i + 1),
@@ -579,8 +594,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
           : "Sell your property faster, at the right price.",
       ownCta: own === "rent" ? "List my property to rent" : "List my property to sell",
       ownSteps: (own === "rent"
-        ? ["Listing & marketing", "Verified tenants", "Site visits", "Documentation work"]
-        : ["Listing & marketing", "Verified buyers", "Site visits", "Documentation work"]
+        ? ["Listing & Marketing", "Verified Tenants", "Site Visits", "Documentation Work"]
+        : ["Listing & Marketing", "Verified Buyers", "Site Visits", "Documentation Work"]
       ).map((t, k) => ({ n: pad(k + 1), t: t })),
       revSlides: [
         [
@@ -630,10 +645,10 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
     const imgs = [
       "/media/vp-plot-land.jpg",
       "/media/residential-tower.jpg",
-      "/media/villa-duplex.jpg",
-      "/media/villa-duplex.jpg",
-      "/media/vp-commercial.jpg",
-      "/media/vp-commercial.jpg",
+      "/media/villa-pool-day.jpg",
+      "/media/villa-pool-day.jpg",
+      "/media/commercial-day.jpg",
+      "/media/commercial-day.jpg",
       "/media/vp-industrial-new.jpg",
     ];
     return {
@@ -706,6 +721,9 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       marqueeRef: (el) => {
         this._mq = el;
       },
+      knowOpen: !!(this.state && this.state.know),
+      knowLbl: this.state && this.state.know ? "Show less" : "Know more",
+      knowTgl: () => this.setState({ know: !(this.state && this.state.know) }),
       ...this._lf(),
       services: [
         {
@@ -927,14 +945,14 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
         <Hero v={v} />
         <LookingFor v={v} />
         <Properties v={v} />
-        <Marquee v={v} />
+        <Developers v={v} />
         <AboutUs v={v} />
+        <Marquee v={v} />
         <RentOrBuy v={v} />
         <Expertise v={v} />
         <Brands v={v} />
         <Owners v={v} />
         <WhyChooseUs v={v} />
-        <Developers v={v} />
         <Reviews v={v} />
         <Contact v={v} />
         <Footer v={v} />
