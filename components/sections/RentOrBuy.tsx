@@ -107,7 +107,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="glass"
                 style={{ padding: "9px 16px", borderRadius: "999px", fontSize: "13px", color: "#FFFFFF" }}
               >
-                From <strong style={{ fontWeight: "500" }}>₹ 10–15K / month</strong>
+                From <strong style={{ fontWeight: "500" }}>₹ 15K / month</strong>
               </span>
             </div>
             <div

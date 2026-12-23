@@ -339,8 +339,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       [
         "Comprehensive Real Estate Solutions",
         "Invest • Buy • Sell • Rent • Lease",
-        "/media/e01b.jpg",
-        "Estate Stars consultant shaking hands with a client family in a city-view boardroom",
+        "/media/consultation-day.jpg",
+        "Real estate consultant shaking hands with a couple over floor plans and a tower model",
         "Verified, exclusive & premium property opportunities across land, residential, commercial & industrial segments in Pune & Mumbai, tailored to your needs.",
         ["Verified Property Listings", "Exclusive Market Opportunities", "Expert Assistance from Search to Closure"],
       ],

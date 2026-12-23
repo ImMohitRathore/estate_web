@@ -485,9 +485,27 @@ export default function Brands({ v }: { v: ViewModel }) {
             }}
           >
             <img
-              src="/media/tatamotors.png"
-              alt="Tata Motors"
-              style={{ height: "22px", width: "auto", maxWidth: "160px", objectFit: "contain" }}
+              src="/media/reliance.png"
+              alt="Reliance"
+              style={{ height: "38px", width: "auto", maxWidth: "160px", objectFit: "contain" }}
+            />
+          </span>
+          <span
+            className="es-brand"
+            style={{
+              flex: "none",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: "0 52px",
+              height: "56px",
+              borderRight: "1px solid #ECE7E3",
+            }}
+          >
+            <img
+              src="/media/kannukichai.png"
+              alt="Kannu Ki Chai"
+              style={{ height: "22px", width: "auto", maxWidth: "200px", objectFit: "contain" }}
             />
           </span>
           <span
@@ -953,9 +971,27 @@ export default function Brands({ v }: { v: ViewModel }) {
             }}
           >
             <img
-              src="/media/tatamotors.png"
-              alt="Tata Motors"
-              style={{ height: "22px", width: "auto", maxWidth: "160px", objectFit: "contain" }}
+              src="/media/reliance.png"
+              alt="Reliance"
+              style={{ height: "38px", width: "auto", maxWidth: "160px", objectFit: "contain" }}
+            />
+          </span>
+          <span
+            className="es-brand"
+            style={{
+              flex: "none",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: "0 52px",
+              height: "56px",
+              borderRight: "1px solid #ECE7E3",
+            }}
+          >
+            <img
+              src="/media/kannukichai.png"
+              alt="Kannu Ki Chai"
+              style={{ height: "22px", width: "auto", maxWidth: "200px", objectFit: "contain" }}
             />
           </span>
         </div>
