@@ -120,13 +120,13 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               }}
             >
               <h3 style={{ margin: "0", textAlign: "center", fontSize: "18px", lineHeight: "1.25", fontWeight: "500" }}>
-                Rent a home
+                RENT
               </h3>
               <span className="m-cmp-or" style={{ textAlign: "center", fontSize: "12px", color: "#8A7D73" }}>
                 or
               </span>
               <h3 style={{ margin: "0", textAlign: "center", fontSize: "18px", lineHeight: "1.25", fontWeight: "500" }}>
-                Own your home
+                BUY
               </h3>
             </div>
             <div role="table" aria-label="Rent and buy compared" style={{ borderBottom: "1px solid #E4DED7" }}>
@@ -337,15 +337,15 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           >
             <img
               className="es-zoom"
-              src="/media/buy-home-day.jpg"
-              alt="Modern stone and wood home with an open gate and front garden in morning light"
+              src="/media/buy-apartment-day.jpg"
+              alt="Neat cream and terracotta apartment building with balconies and an entrance gate in morning light"
               style={{
                 position: "absolute",
                 inset: "0",
                 width: "100%",
                 height: "100%",
                 objectFit: "cover",
-                objectPosition: "62% 50%",
+                objectPosition: "50% 50%",
               }}
             />
             <figcaption
