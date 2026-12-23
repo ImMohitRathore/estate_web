@@ -49,8 +49,8 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           className="m-cmp"
           style={{
             display: "grid",
-            gridTemplateColumns: "310px minmax(0, 1fr) 310px",
-            gridTemplateAreas: "'a t b'",
+            gridTemplateColumns: "378px minmax(0, 1fr)",
+            gridTemplateAreas: "'a t' 'b t'",
             gap: "20px",
             alignItems: "stretch",
           }}
@@ -61,7 +61,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               gridArea: "a",
               margin: "0",
               position: "relative",
-              minHeight: "400px",
+              aspectRatio: "1280 / 854",
               borderRadius: "26px",
               overflow: "hidden",
               background: "#EDE8E3",
@@ -69,8 +69,8 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           >
             <img
               className="es-zoom"
-              src="/media/rent-living-premium.jpg"
-              alt="Bright premium living room with a cream sofa, wooden table and a green balcony with city view"
+              src="/media/rent-client.jpg"
+              alt="Bright high-rise living room with a grey sofa, glass coffee table and city view"
               style={{
                 position: "absolute",
                 inset: "0",
@@ -105,7 +105,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               flexDirection: "column",
               justifyContent: "space-between",
               gap: "18px",
-              padding: "26px 20px",
+              padding: "28px 28px 26px",
               borderRadius: "26px",
               background: "#F6F4EF",
             }}
@@ -114,7 +114,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               className="m-cmp-row"
               style={{
                 display: "grid",
-                gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
+                gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
                 alignItems: "center",
                 gap: "0 12px",
               }}
@@ -145,11 +145,11 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "10px 0",
-                  minHeight: "52px",
+                  minHeight: "70px",
                   boxSizing: "border-box",
                   borderTop: "1px solid #E4DED7",
                 }}
@@ -187,11 +187,11 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "10px 0",
-                  minHeight: "52px",
+                  minHeight: "70px",
                   boxSizing: "border-box",
                   borderTop: "1px solid #E4DED7",
                 }}
@@ -229,11 +229,11 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "10px 0",
-                  minHeight: "52px",
+                  minHeight: "70px",
                   boxSizing: "border-box",
                   borderTop: "1px solid #E4DED7",
                 }}
@@ -271,11 +271,11 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "10px 0",
-                  minHeight: "52px",
+                  minHeight: "70px",
                   boxSizing: "border-box",
                   borderTop: "1px solid #E4DED7",
                 }}
@@ -313,11 +313,11 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "10px 0",
-                  minHeight: "52px",
+                  minHeight: "70px",
                   boxSizing: "border-box",
                   borderTop: "1px solid #E4DED7",
                 }}
@@ -389,7 +389,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               gridArea: "b",
               margin: "0",
               position: "relative",
-              minHeight: "400px",
+              aspectRatio: "1280 / 854",
               borderRadius: "26px",
               overflow: "hidden",
               background: "#EDE8E3",
@@ -397,8 +397,8 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           >
             <img
               className="es-zoom"
-              src="/media/buy-society-premium.jpg"
-              alt="Premium apartment building with planted balconies, palm trees and a reflecting pool in morning light"
+              src="/media/buy-client.jpg"
+              alt="Modern white two-storey home with glass balconies, a green lawn and a landscaped garden"
               style={{
                 position: "absolute",
                 inset: "0",

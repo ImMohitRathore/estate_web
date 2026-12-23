@@ -647,9 +647,11 @@ textarea.es-line {
     grid-template-areas: "a b" "t t" !important;
     gap: 14px !important;
   }
-  .m-cmp > figure {
-    min-height: 0 !important;
-    aspect-ratio: 3 / 4;
+  .m-cmp .m-cmp-row {
+    min-height: 52px !important;
+  }
+  .m-cmp > div {
+    padding: 26px 20px !important;
   }
 }
 @media (max-width: 600px) {
