@@ -405,24 +405,6 @@ textarea.es-line {
     padding-left: 20px !important;
     padding-right: 20px !important;
   }
-  .m-cmp {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
-    gap: 8px 14px !important;
-  }
-  .m-cmp-l {
-    grid-column: 1 / -1;
-    order: -1;
-  }
-  .m-cmp > span,
-  .m-cmp > a {
-    font-size: 14px !important;
-  }
-  .m-cmp > a {
-    padding: 13px 16px !important;
-  }
-  .m-cmp-ph {
-    gap: 14px !important;
-  }
   .m-own-body {
     padding: 32px 24px !important;
   }
@@ -655,5 +637,30 @@ textarea.es-line {
   }
   .esp-h > span {
     display: inline !important;
+  }
+}
+
+/* Rent or buy: photos on top, table below on small screens */
+@media (max-width: 1100px) {
+  .m-cmp {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-areas: "a b" "t t" !important;
+    gap: 14px !important;
+  }
+  .m-cmp > figure {
+    min-height: min(320px, 48vw) !important;
+  }
+}
+@media (max-width: 600px) {
+  .m-cmp-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 4px 14px !important;
+  }
+  .m-cmp-l {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+  .m-cmp-or {
+    display: none;
   }
 }
