@@ -69,8 +69,8 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           >
             <img
               className="es-zoom"
-              src="/media/rent-client.jpg"
-              alt="Bright high-rise living room with a grey sofa, glass coffee table and city view"
+              src="/media/rent-living-wide.jpg"
+              alt="Bright living room with a cream sofa, wooden coffee table, ceiling fan and a green balcony with city view"
               style={{
                 position: "absolute",
                 inset: "0",
@@ -397,8 +397,8 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           >
             <img
               className="es-zoom"
-              src="/media/buy-client.jpg"
-              alt="Modern white two-storey home with glass balconies, a green lawn and a landscaped garden"
+              src="/media/buy-home-wide.jpg"
+              alt="Modern white two-storey home with glass balconies, a green lawn and a stepping-stone path"
               style={{
                 position: "absolute",
                 inset: "0",
