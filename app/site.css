@@ -405,8 +405,23 @@ textarea.es-line {
     padding-left: 20px !important;
     padding-right: 20px !important;
   }
-  .m-rb-body {
-    padding: 30px 24px 34px !important;
+  .m-cmp {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    gap: 8px 14px !important;
+  }
+  .m-cmp-l {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+  .m-cmp > span,
+  .m-cmp > a {
+    font-size: 14px !important;
+  }
+  .m-cmp > a {
+    padding: 13px 16px !important;
+  }
+  .m-cmp-ph {
+    gap: 14px !important;
   }
   .m-own-body {
     padding: 32px 24px !important;
@@ -629,5 +644,16 @@ textarea.es-line {
   .esp-tab {
     font-size: 13px !important;
     padding: 10px 6px !important;
+  }
+}
+
+/* Properties heading stays on one line on desktop */
+@media (min-width: 1241px) {
+  .esp-h {
+    white-space: nowrap;
+    font-size: min(28px, 2vw) !important;
+  }
+  .esp-h > span {
+    display: inline !important;
   }
 }

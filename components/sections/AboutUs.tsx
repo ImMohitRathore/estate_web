@@ -69,7 +69,7 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.72)",
               }}
             >
-              Established in 2024, <strong style={{ fontWeight: "500", color: "#F6F4EF" }}>ESTATE STARS</strong> is a
+              <strong style={{ fontWeight: "500", color: "#F6F4EF" }}>ESTATE STARS</strong>, established in 2024, is a
               RERA-Registered Real Estate Consultancy & Advisory Firm, delivering comprehensive real estate solutions
               across Pune & Mumbai, Maharashtra.
             </p>
@@ -195,7 +195,7 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                   color: "rgba(255,255,255,0.72)",
                 }}
               >
-                Sahil Sasar is an entrepreneur and real estate expert with strong market knowledge and hands-on industry
+                Sahil Sasar is an Entrepreneur and Real Estate Expert with strong market knowledge and hands-on industry
                 experience across Pune & Mumbai, Maharashtra. Driven by his entrepreneurial vision, he established
                 ESTATE STARS to deliver professional real estate advisory, integrated solutions and transparent
                 services.

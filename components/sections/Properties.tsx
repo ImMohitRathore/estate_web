@@ -80,6 +80,7 @@ export default function Properties({ v }: { v: ViewModel }) {
               {v.propEyebrow}
             </span>
             <h2
+              className="esp-h"
               style={{
                 margin: "0",
                 fontSize: "28px",
