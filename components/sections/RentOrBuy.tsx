@@ -49,7 +49,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           className="m-cmp"
           style={{
             display: "grid",
-            gridTemplateColumns: "300px minmax(0, 1fr) 300px",
+            gridTemplateColumns: "310px minmax(0, 1fr) 310px",
             gridTemplateAreas: "'a t b'",
             gap: "20px",
             alignItems: "stretch",
@@ -69,15 +69,15 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           >
             <img
               className="es-zoom"
-              src="/media/rent-living-day.jpg"
-              alt="Bright furnished living room with a balcony and green city view"
+              src="/media/rent-living-premium.jpg"
+              alt="Bright premium living room with a cream sofa, wooden table and a green balcony with city view"
               style={{
                 position: "absolute",
                 inset: "0",
                 width: "100%",
                 height: "100%",
                 objectFit: "cover",
-                objectPosition: "42% 60%",
+                objectPosition: "50% 50%",
               }}
             />
             <figcaption
@@ -105,7 +105,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               flexDirection: "column",
               justifyContent: "space-between",
               gap: "18px",
-              padding: "26px 24px",
+              padding: "26px 20px",
               borderRadius: "26px",
               background: "#F6F4EF",
             }}
@@ -114,7 +114,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               className="m-cmp-row"
               style={{
                 display: "grid",
-                gridTemplateColumns: "minmax(0, 1fr) 104px minmax(0, 1fr)",
+                gridTemplateColumns: "minmax(0, 1fr) 88px minmax(0, 1fr)",
                 alignItems: "center",
                 gap: "0 12px",
               }}
@@ -135,7 +135,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 104px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 88px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "15px 0",
@@ -167,7 +167,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 104px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 88px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "15px 0",
@@ -199,7 +199,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 104px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 88px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "15px 0",
@@ -231,7 +231,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 104px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 88px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "15px 0",
@@ -263,7 +263,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 104px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 88px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "15px 0",
@@ -337,8 +337,8 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           >
             <img
               className="es-zoom"
-              src="/media/buy-apartment-day.jpg"
-              alt="Neat cream and terracotta apartment building with balconies and an entrance gate in morning light"
+              src="/media/buy-society-premium.jpg"
+              alt="Premium apartment building with planted balconies, palm trees and a reflecting pool in morning light"
               style={{
                 position: "absolute",
                 inset: "0",

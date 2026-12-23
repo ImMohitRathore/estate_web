@@ -648,7 +648,8 @@ textarea.es-line {
     gap: 14px !important;
   }
   .m-cmp > figure {
-    min-height: min(320px, 48vw) !important;
+    min-height: 0 !important;
+    aspect-ratio: 3 / 4;
   }
 }
 @media (max-width: 600px) {
