@@ -49,8 +49,8 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
           className="m-cmp"
           style={{
             display: "grid",
-            gridTemplateColumns: "378px minmax(0, 1fr)",
-            gridTemplateAreas: "'a t' 'b t'",
+            gridTemplateColumns: "310px minmax(0, 1fr) 310px",
+            gridTemplateAreas: "'a t b'",
             gap: "20px",
             alignItems: "stretch",
           }}
@@ -61,7 +61,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               gridArea: "a",
               margin: "0",
               position: "relative",
-              aspectRatio: "1280 / 854",
+              minHeight: "400px",
               borderRadius: "26px",
               overflow: "hidden",
               background: "#EDE8E3",
@@ -105,7 +105,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               flexDirection: "column",
               justifyContent: "space-between",
               gap: "18px",
-              padding: "28px 28px 26px",
+              padding: "26px 20px",
               borderRadius: "26px",
               background: "#F6F4EF",
             }}
@@ -114,7 +114,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               className="m-cmp-row"
               style={{
                 display: "grid",
-                gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
+                gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
                 alignItems: "center",
                 gap: "0 12px",
               }}
@@ -145,11 +145,11 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "10px 0",
-                  minHeight: "70px",
+                  minHeight: "52px",
                   boxSizing: "border-box",
                   borderTop: "1px solid #E4DED7",
                 }}
@@ -187,11 +187,11 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "10px 0",
-                  minHeight: "70px",
+                  minHeight: "52px",
                   boxSizing: "border-box",
                   borderTop: "1px solid #E4DED7",
                 }}
@@ -229,11 +229,11 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "10px 0",
-                  minHeight: "70px",
+                  minHeight: "52px",
                   boxSizing: "border-box",
                   borderTop: "1px solid #E4DED7",
                 }}
@@ -271,11 +271,11 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "10px 0",
-                  minHeight: "70px",
+                  minHeight: "52px",
                   boxSizing: "border-box",
                   borderTop: "1px solid #E4DED7",
                 }}
@@ -313,11 +313,11 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 className="m-cmp-row"
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "minmax(0, 1fr) 170px minmax(0, 1fr)",
+                  gridTemplateColumns: "minmax(0, 1fr) 98px minmax(0, 1fr)",
                   alignItems: "center",
                   gap: "0 12px",
                   padding: "10px 0",
-                  minHeight: "70px",
+                  minHeight: "52px",
                   boxSizing: "border-box",
                   borderTop: "1px solid #E4DED7",
                 }}
@@ -389,7 +389,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               gridArea: "b",
               margin: "0",
               position: "relative",
-              aspectRatio: "1280 / 854",
+              minHeight: "400px",
               borderRadius: "26px",
               overflow: "hidden",
               background: "#EDE8E3",
