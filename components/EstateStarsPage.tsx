@@ -593,7 +593,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
           ? "Rent your property faster, at the right price, with the experts."
           : "Sell your property faster, at the right price, with the experts.",
       ownCardLbl: own === "rent" ? "RENT YOUR PROPERTY" : "SELL YOUR PROPERTY",
-      ownDesc: own === "rent" ? "Your property is in safe hands, from the first enquiry to the final key handover." : "Your property is in safe hands, from the first enquiry to the final registration.",
+      ownDesc: own === "rent" ? "From the first enquiry to the final key handover." : "From the first enquiry to the final registration.",
       ownCta: own === "rent" ? "List my property to rent" : "List my property to sell",
       ownSteps: (own === "rent"
         ? ["Listing & Marketing", "Verified Tenants", "Site Visits", "Documentation Work"]
