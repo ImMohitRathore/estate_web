@@ -119,14 +119,14 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 gap: "0 12px",
               }}
             >
-              <h3 style={{ margin: "0", textAlign: "center", fontSize: "18px", lineHeight: "1.25", fontWeight: "500" }}>
+              <h3 style={{ margin: "0", textAlign: "center", fontSize: "16px", lineHeight: "1.25", fontWeight: "500" }}>
                 RENT
               </h3>
               <span
                 className="m-cmp-or"
                 style={{
                   textAlign: "center",
-                  fontSize: "11px",
+                  fontSize: "9.5px",
                   fontWeight: "500",
                   letterSpacing: "0.06em",
                   textTransform: "uppercase",
@@ -135,7 +135,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               >
                 Comparison
               </span>
-              <h3 style={{ margin: "0", textAlign: "center", fontSize: "18px", lineHeight: "1.25", fontWeight: "500" }}>
+              <h3 style={{ margin: "0", textAlign: "center", fontSize: "16px", lineHeight: "1.25", fontWeight: "500" }}>
                 BUY
               </h3>
             </div>
@@ -156,7 +156,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               >
                 <span
                   role="cell"
-                  style={{ textAlign: "center", fontSize: "14px", lineHeight: "1.5", fontWeight: "400" }}
+                  style={{ textAlign: "center", fontSize: "12.5px", lineHeight: "1.45", fontWeight: "400" }}
                 >
                   Security Deposit
                 </span>
@@ -165,7 +165,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                   className="m-cmp-l"
                   style={{
                     textAlign: "center",
-                    fontSize: "11px",
+                    fontSize: "9.5px",
                     lineHeight: "1.4",
                     fontWeight: "500",
                     letterSpacing: "0.06em",
@@ -177,7 +177,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 </span>
                 <span
                   role="cell"
-                  style={{ textAlign: "center", fontSize: "14px", lineHeight: "1.5", fontWeight: "400" }}
+                  style={{ textAlign: "center", fontSize: "12.5px", lineHeight: "1.45", fontWeight: "400" }}
                 >
                   Down Payment
                 </span>
@@ -198,7 +198,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               >
                 <span
                   role="cell"
-                  style={{ textAlign: "center", fontSize: "14px", lineHeight: "1.5", fontWeight: "400" }}
+                  style={{ textAlign: "center", fontSize: "12.5px", lineHeight: "1.45", fontWeight: "400" }}
                 >
                   Monthly Rental Payments
                 </span>
@@ -207,7 +207,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                   className="m-cmp-l"
                   style={{
                     textAlign: "center",
-                    fontSize: "11px",
+                    fontSize: "9.5px",
                     lineHeight: "1.4",
                     fontWeight: "500",
                     letterSpacing: "0.06em",
@@ -219,7 +219,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 </span>
                 <span
                   role="cell"
-                  style={{ textAlign: "center", fontSize: "14px", lineHeight: "1.5", fontWeight: "400" }}
+                  style={{ textAlign: "center", fontSize: "12.5px", lineHeight: "1.45", fontWeight: "400" }}
                 >
                   Flexible Home Loan EMI
                 </span>
@@ -240,7 +240,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               >
                 <span
                   role="cell"
-                  style={{ textAlign: "center", fontSize: "14px", lineHeight: "1.5", fontWeight: "400" }}
+                  style={{ textAlign: "center", fontSize: "12.5px", lineHeight: "1.45", fontWeight: "400" }}
                 >
                   Right to Use the Property
                 </span>
@@ -249,7 +249,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                   className="m-cmp-l"
                   style={{
                     textAlign: "center",
-                    fontSize: "11px",
+                    fontSize: "9.5px",
                     lineHeight: "1.4",
                     fontWeight: "500",
                     letterSpacing: "0.06em",
@@ -261,7 +261,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 </span>
                 <span
                   role="cell"
-                  style={{ textAlign: "center", fontSize: "14px", lineHeight: "1.5", fontWeight: "400" }}
+                  style={{ textAlign: "center", fontSize: "12.5px", lineHeight: "1.45", fontWeight: "400" }}
                 >
                   Ownership Rights
                 </span>
@@ -282,7 +282,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               >
                 <span
                   role="cell"
-                  style={{ textAlign: "center", fontSize: "14px", lineHeight: "1.5", fontWeight: "400" }}
+                  style={{ textAlign: "center", fontSize: "12.5px", lineHeight: "1.45", fontWeight: "400" }}
                 >
                   Greater Freedom to Relocate
                 </span>
@@ -291,7 +291,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                   className="m-cmp-l"
                   style={{
                     textAlign: "center",
-                    fontSize: "11px",
+                    fontSize: "9.5px",
                     lineHeight: "1.4",
                     fontWeight: "500",
                     letterSpacing: "0.06em",
@@ -303,7 +303,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 </span>
                 <span
                   role="cell"
-                  style={{ textAlign: "center", fontSize: "14px", lineHeight: "1.5", fontWeight: "400" }}
+                  style={{ textAlign: "center", fontSize: "12.5px", lineHeight: "1.45", fontWeight: "400" }}
                 >
                   Long-Term Settlement
                 </span>
@@ -324,7 +324,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
               >
                 <span
                   role="cell"
-                  style={{ textAlign: "center", fontSize: "14px", lineHeight: "1.5", fontWeight: "400" }}
+                  style={{ textAlign: "center", fontSize: "12.5px", lineHeight: "1.45", fontWeight: "400" }}
                 >
                   Lower Initial Financial Commitment
                 </span>
@@ -333,7 +333,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                   className="m-cmp-l"
                   style={{
                     textAlign: "center",
-                    fontSize: "11px",
+                    fontSize: "9.5px",
                     lineHeight: "1.4",
                     fontWeight: "500",
                     letterSpacing: "0.06em",
@@ -345,7 +345,7 @@ export default function RentOrBuy({ v }: { v: ViewModel }) {
                 </span>
                 <span
                   role="cell"
-                  style={{ textAlign: "center", fontSize: "14px", lineHeight: "1.5", fontWeight: "400" }}
+                  style={{ textAlign: "center", fontSize: "12.5px", lineHeight: "1.45", fontWeight: "400" }}
                 >
                   Potential Asset Appreciation
                 </span>
