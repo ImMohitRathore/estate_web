@@ -590,8 +590,8 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       })),
       ownTitle:
         own === "rent"
-          ? "Rent out your property faster, with the experts."
-          : "Sell your property faster, at the right price.",
+          ? "Rent your property faster, at the right price, with the experts."
+          : "Sell your property faster, at the right price, with the experts.",
       ownCta: own === "rent" ? "List my property to rent" : "List my property to sell",
       ownSteps: (own === "rent"
         ? ["Listing & Marketing", "Verified Tenants", "Site Visits", "Documentation Work"]
