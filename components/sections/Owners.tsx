@@ -90,12 +90,12 @@ export default function Owners({ v }: { v: ViewModel }) {
               gap: "6px",
             }}
           >
-            <span style={{ fontSize: "11px", letterSpacing: "0.2em", color: "#C9BEB5" }}>RENT YOUR PROPERTY WITH</span>
+            <span style={{ fontSize: "11px", letterSpacing: "0.2em", color: "#C9BEB5" }}>{v.ownCardLbl}</span>
             <span style={{ fontSize: "30px", lineHeight: "1.1", fontWeight: "300", letterSpacing: "-0.02em" }}>
-              Hassle-free service
+              In safe hands
             </span>
             <span style={{ fontSize: "13px", color: "rgba(255,255,255,0.8)" }}>
-              with expert support from listing to handover.
+              {v.ownDesc}
             </span>
           </div>
         </div>
@@ -181,7 +181,7 @@ export default function Owners({ v }: { v: ViewModel }) {
               color: "rgba(255,255,255,0.75)",
             }}
           >
-            {v.ownDesc}
+            Our Property Management team takes care of it end to end, so you save time, get the right price and stay stress-free.
           </p>
           <ol
             className="m-1col"
