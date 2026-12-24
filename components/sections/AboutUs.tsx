@@ -69,9 +69,10 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.72)",
               }}
             >
-              <strong style={{ fontWeight: "500", color: "#F6F4EF" }}>ESTATE STARS</strong>, established in 2024, is a
-              RERA-Registered Real Estate Consultancy & Advisory Firm, delivering comprehensive real estate solutions
-              across Pune & Mumbai, Maharashtra.
+              <strong style={{ fontWeight: "500", color: "#F6F4EF" }}>ESTATE STARS</strong> is a MahaRERA - Registered
+              Real Estate Consultancy & Advisory Firm, delivering comprehensive real estate solutions across Pune &
+              Mumbai, Maharashtra, India. Established in 2024, the firm focuses on providing professional guidance and
+              integrated solutions across the real estate sector.
             </p>
             <p
               style={{
@@ -95,9 +96,8 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                 color: "rgba(255,255,255,0.72)",
               }}
             >
-              Our commitment is to redefine the real estate experience through exceptional services, innovative
-              solutions and customer-focused practices, while promoting sustainable, eco-friendly development and
-              creating lasting value for customers, stakeholders and the community.
+              We aim to enhance the real estate experience through innovation, customer-focused practices and
+              sustainable development, creating meaningful value for customers, stakeholders and the community.
             </p>
             <button
               type="button"
@@ -168,6 +168,16 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                 gap: "10px",
               }}
             >
+              <p
+                style={{
+                  margin: "0 0 6px",
+                  fontSize: "12px",
+                  letterSpacing: "0.28em",
+                  color: "rgba(255,255,255,0.55)",
+                }}
+              >
+                ABOUT THE FOUNDER
+              </p>
               <h3
                 style={{
                   margin: "0",
@@ -195,10 +205,10 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                   color: "rgba(255,255,255,0.72)",
                 }}
               >
-                Sahil Sasar is an Entrepreneur and Real Estate Expert with strong market knowledge and hands-on industry
-                experience across Pune & Mumbai, Maharashtra. Driven by his entrepreneurial vision, he established
-                ESTATE STARS to deliver professional real estate advisory, integrated solutions and transparent
-                services.
+                Sahil Sasar is an Entrepreneur and Real Estate Expert with hands-on industry experience and a strong
+                understanding of Maharashtra’s evolving property market, particularly Pune and Mumbai. Driven by his
+                entrepreneurial vision, he established ESTATE STARS to pursue opportunities and build meaningful
+                professional relationships across the real estate sector.
               </p>
               <p
                 style={{
@@ -209,10 +219,22 @@ export default function AboutUs({ v }: { v: ViewModel }) {
                   color: "rgba(255,255,255,0.72)",
                 }}
               >
-                With expertise in land acquisition, residential and commercial transactions, and real estate
-                development, he focuses on identifying valuable opportunities and creating lasting value. His vision is
-                to simplify the real estate experience, transform industry practices through innovative solutions,
-                elevate service standards and promote sustainable, environmentally responsible development.
+                With expertise in land acquisition, residential and commercial transactions, investment opportunities
+                and real estate development, he brings a practical, market-oriented approach to identifying strategic
+                prospects. Based in Pune, his professional network with landowners, developers and industry stakeholders
+                provides access to distinctive property opportunities.
+              </p>
+              <p
+                style={{
+                  margin: "0",
+                  fontSize: "15px",
+                  fontWeight: "300",
+                  lineHeight: "1.8",
+                  color: "rgba(255,255,255,0.72)",
+                }}
+              >
+                His vision is to contribute to the evolving real estate industry through progressive thinking, strategic
+                partnerships, professional excellence and long-term value creation.
               </p>
             </div>
           </div>
