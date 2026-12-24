@@ -691,7 +691,7 @@ export default class EstateStarsPage extends Component<Record<string, never>, an
       progT: st.prog ? "width 6.4s linear" : "none",
       cats: list.map((c, k) => ({
         num: pad(k + 1),
-        lbl: deal === "rent" ? "Per Month" : "Onwards",
+        lbl: "From",
         name: c.name,
         types: c.types,
         p: c.p + (/^\/Sq\.Ft\./.test(c.u || "") ? "/Sq.Ft." : ""),
