@@ -181,8 +181,7 @@ export default function Owners({ v }: { v: ViewModel }) {
               color: "rgba(255,255,255,0.75)",
             }}
           >
-            Our Property Management team takes care of it end to end, so you save time, get the right price and stay
-            stress-free.
+            {v.ownDesc}
           </p>
           <ol
             className="m-1col"
